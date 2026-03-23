@@ -1,0 +1,13 @@
+# Core pipeline
+arxiv>=2.1.0
+anthropic>=0.40.0
+elevenlabs>=1.0.0
+pydub>=0.25.1
+pymupdf>=1.23.0
+
+# CLI / env
+python-dotenv>=1.0.0
+
+# Testing
+pytest>=8.0.0
+pytest-mock>=3.12.0
